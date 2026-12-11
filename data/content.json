@@ -1,0 +1,158 @@
+{
+  "updated": "2026-12-12",
+  "meta": {
+    "title": "AI Search Visibility, GEO & RAG Indexing Stack (2026 Pricing & Open-Source)",
+    "tagline": "How to track and improve brand citations across ChatGPT, Perplexity & Google AI Overviews — managed GEO platforms vs DIY open-source crawlers.",
+    "intro": "Traditional blue-link rank trackers miss citations inside ChatGPT, Google AI Overviews, Perplexity, Claude, and Copilot. Teams now face a clear build-vs-buy split: adopt a managed AI search visibility platform that monitors prompts across models out of the box, or wire together open-source LLM crawlers, vector stores, and metasearch engines yourself. Every price and repository below was verified on 2026-12-12.",
+    "owner_repo": "charetterat/ai-search-visibility-seo-stack",
+    "disclaimer": "Compiled from official public pricing pages and upstream GitHub repositories as of 2026-12-12 — no endorsement or guaranteed ranking lift."
+  },
+  "sections": [
+    {
+      "title": "Managed AI Search Visibility (GEO) vs DIY Prompt Sampling",
+      "icon": "📊",
+      "description": "| Approach | Verified December 2026 Cost | Models & Outputs Covered | When to Choose |\n|---|---:|---|---|\n| **Searchable (Pro / Scale / Agency)** | **$125 /mo** Pro · **$400 /mo** Scale (20% off annual; free AI visibility report) | ChatGPT, Google AI Overviews & Perplexity included; add-ons for Claude, Gemini, Grok, Copilot & DeepSeek; agency white-label & Looker Studio from $250/mo | Marketing, growth & SaaS teams that need continuous multi-model citation tracking and client-ready reports without maintaining residential proxies |\n| **DIY Open-Source Crawler + API Script** | **$0 software + proxy & LLM API spend** | Custom prompt scripts over Crawl4AI / Firecrawl + SearXNG + Qdrant | Engineers running one-off technical audits or feeding clean Markdown into internal RAG pipelines |",
+      "items": [
+        {
+          "name": "Searchable AI Search Visibility Platform",
+          "url": "https://searchable.com/?ref=darion",
+          "what": "Managed AI search and Generative Engine Optimization (GEO) tracker starting with a no-credit-card free AI visibility report, $125/mo Pro tier, and $400/mo Scale tier (20% discount on annual billing). Tracks brand answers across ChatGPT, Google AI Overviews, and Perplexity, with agency pitch prompts and Looker Studio integration on agency plans.",
+          "tags": [
+            "$125/mo",
+            "ai-overviews",
+            "geo-tracking"
+          ]
+        },
+        {
+          "name": "Searchable Plans & Model Coverage Matrix",
+          "url": "https://www.searchable.com/pricing",
+          "what": "Official plan breakdown covering Pro ($125/mo), Scale ($400/mo), Enterprise ($999+/mo), agency white-label tiers (from $250/mo), and optional model add-ons (Claude, Gemini, Copilot, DeepSeek, Grok).",
+          "tags": [
+            "pricing-matrix",
+            "agency-seo"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Open-Source LLM Crawlers & AI Search Engines (Build It Yourself)",
+      "icon": "🛠️",
+      "description": "If your goal is making your own documentation LLM-readable or building an internal AI answer engine rather than tracking external brand share-of-voice, use these battle-tested open-source components.",
+      "items": [
+        {
+          "name": "Crawl4AI",
+          "url": "https://github.com/unclecode/crawl4ai",
+          "what": "Open-source LLM-friendly web crawler and scraper built specifically to turn JS-heavy sites into clean Markdown and structured JSON for RAG and AI agents, avoiding commercial scraping API lock-in.",
+          "tags": [
+            "open-source",
+            "llm-crawler",
+            "python"
+          ]
+        },
+        {
+          "name": "Firecrawl",
+          "url": "https://github.com/mendableai/firecrawl",
+          "what": "Turns entire websites into LLM-ready Markdown or structured data with a single API, handling dynamic rendering, sitemaps, and anti-bot edge cases; self-hostable or available as a cloud API.",
+          "tags": [
+            "web-to-markdown",
+            "rag-ingestion",
+            "typescript"
+          ]
+        },
+        {
+          "name": "Perplexica",
+          "url": "https://github.com/ItzCrazyKns/Perplexica",
+          "what": "Open-source AI-powered answer engine (self-hosted Perplexity alternative) pairing SearXNG metasearch with local Ollama or cloud LLMs so you can inspect exactly how retrieval and citation ranking behave.",
+          "tags": [
+            "ai-search-engine",
+            "self-hosted",
+            "searxng"
+          ]
+        },
+        {
+          "name": "SearXNG",
+          "url": "https://github.com/searxng/searxng",
+          "what": "Privacy-respecting open-source metasearch engine aggregating results from dozens of search services; widely used as the live web-retrieval layer inside self-hosted AI research agents.",
+          "tags": [
+            "metasearch",
+            "self-hosted",
+            "python"
+          ]
+        },
+        {
+          "name": "Qdrant Vector Database",
+          "url": "https://github.com/qdrant/qdrant",
+          "what": "High-performance Rust vector similarity search engine with rich payload filtering, hybrid sparse-dense search, and a clean HTTP/gRPC API for production RAG indexing.",
+          "tags": [
+            "vector-db",
+            "rust",
+            "hybrid-search"
+          ]
+        },
+        {
+          "name": "Meilisearch",
+          "url": "https://github.com/meilisearch/meilisearch",
+          "what": "Rust-based hybrid keyword + semantic search engine ideal for developer documentation sites that need sub-50ms instant search alongside AI vector retrieval.",
+          "tags": [
+            "hybrid-search",
+            "docs-search",
+            "rust"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Adjacent AI Workspace & Cost Guides",
+      "icon": "🔗",
+      "description": "Pair search visibility tracking with multi-model execution workspaces.",
+      "items": [
+        {
+          "name": "AI Agent, Voice & Multi-Model Workspace Pricing Guide",
+          "url": "https://github.com/charetterat/ai-agent-automation-pricing-guide",
+          "what": "Companion 2026 cost calculator comparing hosted multi-model workspaces ($20/mo) and one-time voice/workflow studios ($99) against $89.99/mo separate flagship subscriptions.",
+          "tags": [
+            "cost-calculator",
+            "multi-model"
+          ]
+        }
+      ]
+    }
+  ],
+  "verification_sources": [
+    {
+      "name": "Searchable Pricing",
+      "url": "https://www.searchable.com/pricing",
+      "expected_token": "transparent pricing"
+    },
+    {
+      "name": "Crawl4AI GitHub",
+      "url": "https://github.com/unclecode/crawl4ai",
+      "expected_token": "crawl4ai"
+    },
+    {
+      "name": "Firecrawl GitHub",
+      "url": "https://github.com/mendableai/firecrawl",
+      "expected_token": "firecrawl"
+    },
+    {
+      "name": "Perplexica GitHub",
+      "url": "https://github.com/ItzCrazyKns/Perplexica",
+      "expected_token": "perplexica"
+    },
+    {
+      "name": "SearXNG GitHub",
+      "url": "https://github.com/searxng/searxng",
+      "expected_token": "searxng"
+    },
+    {
+      "name": "Qdrant GitHub",
+      "url": "https://github.com/qdrant/qdrant",
+      "expected_token": "qdrant"
+    },
+    {
+      "name": "Meilisearch GitHub",
+      "url": "https://github.com/meilisearch/meilisearch",
+      "expected_token": "meilisearch"
+    }
+  ]
+}
